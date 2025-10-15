@@ -1,0 +1,15 @@
+{
+  "name": "codetop",
+  "version": "0.1.0",
+  "description": "CLI that asks Codex to identify the key files in a repository and copies the result to your clipboard.",
+  "type": "module",
+  "bin": {
+    "codetop": "./bin/codetop.js"
+  },
+  "scripts": {
+    "lint": "node --check src/index.js"
+  },
+  "dependencies": {
+    "@openai/codex-sdk": "^0.1.0"
+  }
+}
